@@ -178,7 +178,7 @@ SkillBridge AI uses rule-based natural language processing to extract skills fro
 
 You can download the complete ready-to-run project (source code + diagrams + documentation) from:
 
-👉 [https://updategadh.com/ai/ai-based-skill-tracking/](https://updategadh.com/ai/ai-based-skill-tracking/)
+👉 https://updategadh.com/ai/skillbridge-ai-career-gap-analyzer/
 
 Includes:
 
